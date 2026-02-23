@@ -1,70 +1,85 @@
-# Getting Started with Create React App
+# Recio Personal Profile — React.js App
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A modern personal profile web application built with **React.js**, **React Router v6**, and **Bootstrap 5**. Features a green dark-mode color palette with a sleek, minimal aesthetic.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## 📁 File Structure
 
-### `npm start`
+```
+recio-personal-profile/
+├── public/
+│   └── index.html              ← Updated (Bootstrap CDN + Google Fonts)
+└── src/
+    ├── components/
+    │   ├── NavBar.js           ← NEW — Sticky navbar with active links
+    │   ├── Home.js             ← NEW — Welcome page with stats + tech stack
+    │   ├── About.js            ← NEW — Timeline, hobbies section
+    │   ├── Skills.js           ← NEW — Skill bars by category
+    │   ├── Contact.js          ← NEW — Contact form with validation
+    │   └── SubmissionSuccess.js← NEW — Success page after form submit
+    ├── App.js                  ← Updated — Router + layout
+    ├── App.css                 ← Updated — Component & layout styles
+    ├── index.css               ← Updated — CSS variables, global reset
+    └── index.js                ← Updated — React entry point
+```
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+---
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## 🚀 Setup & Installation
 
-### `npm test`
+### 1. Install dependencies
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+```bash
+cd recio-personal-profile
+npm install react-router-dom
+```
 
-### `npm run build`
+> **Note:** Bootstrap is loaded via CDN in `public/index.html` — no `npm install bootstrap` needed.
+> React Bootstrap is used for components (ProgressBar, Form, Button, etc.):
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+```bash
+npm install react-bootstrap
+```
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+### 2. Run the app
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+```bash
+npm start
+```
 
-### `npm run eject`
+The app will open at `http://localhost:3000`.
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+---
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## 📄 Pages
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+| Route | Component | Description |
+|-------|-----------|-------------|
+| `/` | `Home` | Welcome message, intro, career goal, tech stack |
+| `/about` | `About` | Background, education timeline, hobbies |
+| `/skills` | `Skills` | Skill bars grouped by category + other skills |
+| `/contact` | `Contact` | Form with validation → success page |
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+---
 
-## Learn More
+## 🎨 Design System
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+- **Color palette:** Green dark mode (`#0a1a0c` background, `#00e676` accent)
+- **Fonts:** Space Mono (display) + DM Sans (body)
+- **Bootstrap 5** via CDN + `react-bootstrap` for components
+- **Bootstrap Icons** for all iconography
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+---
 
-### Code Splitting
+## ✅ Features
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+- [x] React Router v6 navigation
+- [x] Form validation with error messages
+- [x] `SubmissionSuccess` component on form submit
+- [x] React state for form data
+- [x] Responsive (mobile-friendly)
+- [x] Sticky glassmorphism navbar
+- [x] CSS animations (fadeUp, glow pulse)
+- [x] Active route highlighting
+- [x] 404 fallback route
